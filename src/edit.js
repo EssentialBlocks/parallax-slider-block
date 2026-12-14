@@ -109,20 +109,25 @@ export default function Edit(props) {
 	};
 
 	if (!sliderData.length) {
-		// Show placeholder at the beginning
+		// Show placeholder at the beginning. It must sit inside the blockProps
+		// element: on block API v2+ that element is the block's only wrapper, so
+		// a bare placeholder would render outside the block and could not be
+		// clicked to select it.
 		return (
-			<MediaPlaceholder
-				labels={{
-					title: __("Images", "essential-blocks"),
-					instructions: __(
-						"Drag images, upload new ones or select files from your library. Upload minimum 3 images for better design."
-					),
-				}}
-				onSelect={(images) => onImageSelect(images)}
-				accept="image/*"
-				allowedTypes={["image"]}
-				multiple
-			/>
+			<div {...blockProps}>
+				<MediaPlaceholder
+					labels={{
+						title: __("Images", "essential-blocks"),
+						instructions: __(
+							"Drag images, upload new ones or select files from your library. Upload minimum 3 images for better design."
+						),
+					}}
+					onSelect={(images) => onImageSelect(images)}
+					accept="image/*"
+					allowedTypes={["image"]}
+					multiple
+				/>
+			</div>
 		);
 	}
 

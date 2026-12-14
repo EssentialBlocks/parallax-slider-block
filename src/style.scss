@@ -41,6 +41,11 @@
 		.btn-has-shadow {
 			box-shadow: 0 4px 6px rgba(0, 0, 0, 0.11), 0 1px 3px rgba(0, 0, 0, 0.075);
 		}
+		// A slide whose Button Text is cleared still saves an empty <button>;
+		// hide it so it is neither an empty pill nor a tab stop.
+		.slide__action:empty {
+			display: none;
+		}
 
 		.eb-slider__controls {
 			display: none;

@@ -2,10 +2,11 @@
 
 /**
  * Plugin Name:     Parallax Slider Block
+ * Plugin URI:      https://essential-blocks.com/
  * Description:     Create A Captivating Visual Experience & Impress Your Audience
  * Version:         1.2.13
  * Author:          WPDeveloper
- * Author URI:         https://wpdeveloper.net
+ * Author URI:         https://wpdeveloper.com/
  * License:         GPL-3.0-or-later
  * License URI:     https://www.gnu.org/licenses/gpl-3.0.html
  * Text Domain:     parallax-slider-block

@@ -98,7 +98,7 @@ Yes, it will work with any standard WordPress theme.
 
 == Changelog ==
 
-= 1.2.12 - 17/12/2026 =
+= 1.2.12 - 22/12/2026 =
 * Added: Show Button toggle for each slide
 * Fixed: First click in editor not selecting the block
 * Fixed: Inserter preview images

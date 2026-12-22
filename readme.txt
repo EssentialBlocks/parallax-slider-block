@@ -1,10 +1,10 @@
 === Parallax Slider Block ===
 Contributors: wpdevteam, re_enter_rupok, Asif2BD, rahat89, RahatSheikhLeon
-Tags: gutenberg, block, blocks, editor, progress, progress bar, skill bar, responsive progress bar, animated skillbar, animated progress bar, skill-bars, percentage bar, chart bar, graph bar, gutenberg blocks
+Tags: parallax slider, parallax, slider, gutenberg, block
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.11
+Stable tag: 1.2.12
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -97,6 +97,15 @@ Yes, it will work with any standard WordPress theme.
 
 
 == Changelog ==
+
+= 1.2.12 - 22/12/2026 =
+* Added: Show Button toggle for each slide
+* Fixed: First click in editor not selecting the block
+* Fixed: Inserter preview images
+* Fixed: Editor settings conflict with other Essential Blocks plugins
+* Improved: Switch controls visibility in block settings
+* Improved: Compatibility with WordPress 7.2
+* Few minor bug fixes & improvements
 
 = 1.2.11 - 15/11/2026 =
 * Fixed: Unsaved changes issue in editor

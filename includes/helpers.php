@@ -68,18 +68,39 @@ class Parallax_Slider_Helper
                 );
             }
 
-            wp_localize_script('parallax-slider-block-controls-util', 'EssentialBlocksLocalize', array(
+            /*
+             * `ParallaxSliderBlockLocalize`, not `EssentialBlocksLocalize`.
+             *
+             * wp_localize_script() prints a plain global `var`. Every Essential
+             * Blocks plugin printed the same name, so the last one printed replaced
+             * everyone else's data, and the controls bundles read it lazily, long
+             * after every `-js-extra` block has run. The build rebinds the bundle's
+             * free `EssentialBlocksLocalize` / `eb_conditional_localize` references
+             * onto `ParallaxSliderBlockLocalize` / `ParallaxSliderBlockConditionalLocalize`
+             * (config/localize.js, config/modules.webpack.config.js); keep the
+             * names in sync.
+             */
+            wp_localize_script('parallax-slider-block-controls-util', 'ParallaxSliderBlockLocalize', array(
                 'eb_wp_version' => (float) get_bloginfo('version'),
                 'rest_rootURL' => get_rest_url(),
                 'responsiveBreakpoints' => $responsive_breakpoints,
+                // The controls bundle and the inserter preview (src/example.js) build
+                // image paths from this.
+                'eb_plugins_url'        => PARALLAX_SLIDER_BLOCK_ADMIN_URL,
+                // typography-control-v2 hides the Google font list only on "false".
+                'googleFont'            => 'true',
+                // ebConditionalRegisterBlockType() destructures `all_blocks` and
+                // supportPanel indexes `all_blocks_default`; both must be objects.
+                'all_blocks'            => (object) array(),
+                'all_blocks_default'    => (object) array(),
             ));
 
             if ($pagenow == 'post-new.php' || $pagenow == 'post.php') {
-                wp_localize_script('parallax-slider-block-controls-util', 'eb_conditional_localize', array(
+                wp_localize_script('parallax-slider-block-controls-util', 'ParallaxSliderBlockConditionalLocalize', array(
                     'editor_type' => 'edit-post'
                 ));
             } else if ($pagenow == 'site-editor.php' || $pagenow == 'themes.php') {
-                wp_localize_script('parallax-slider-block-controls-util', 'eb_conditional_localize', array(
+                wp_localize_script('parallax-slider-block-controls-util', 'ParallaxSliderBlockConditionalLocalize', array(
                     'editor_type' => 'edit-site'
                 ));
             }

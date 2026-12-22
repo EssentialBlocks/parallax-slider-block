@@ -1,6 +1,6 @@
 {
 	"name": "parallax-slider",
-	"version": "1.2.11",
+	"version": "1.2.12",
 	"description": "Create A Captivating Visual Experience & Impress Your Audience",
 	"author": "WPDeveloper",
 	"license": "GPL-3.0-or-later",
@@ -9,7 +9,8 @@
 	},
 	"scripts": {
 		"start": "wp-scripts start",
-		"build": "wp-scripts build",
+		"build": "wp-scripts build && npm run build:controls",
+		"build:controls": "cd controls && ./node_modules/.bin/wp-scripts build --config ../config/modules.webpack.config.js",
 		"packages-update": "wp-scripts packages-update"
 	},
 	"devDependencies": {

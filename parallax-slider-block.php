@@ -4,9 +4,6 @@
  * Plugin Name:     Parallax Slider Block
  * Description:     Create A Captivating Visual Experience & Impress Your Audience
  * Version:         1.2.12
- * Requires at least: 6.0
- * Tested up to:    7.1
- * Requires PHP:    7.4
  * Author:          WPDeveloper
  * Author URI:         https://wpdeveloper.net
  * License:         GPL-3.0-or-later

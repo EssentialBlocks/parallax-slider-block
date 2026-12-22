@@ -3,7 +3,7 @@
 /**
  * Plugin Name:     Parallax Slider Block
  * Description:     Create A Captivating Visual Experience & Impress Your Audience
- * Version:         1.2.12
+ * Version:         1.2.13
  * Author:          WPDeveloper
  * Author URI:         https://wpdeveloper.net
  * License:         GPL-3.0-or-later
@@ -33,7 +33,7 @@ if ( file_exists( __DIR__ . '/lib/style-handler/style-handler.php' ) ) {
 }
 
 function create_block_parallax_slider_block_init() {
-    define( 'PARALLAX_SLIDER_BLOCK_VERSION', "1.2.12" );
+    define( 'PARALLAX_SLIDER_BLOCK_VERSION', "1.2.13" );
     define( 'PARALLAX_SLIDER_BLOCK_ADMIN_URL', plugin_dir_url( __FILE__ ) );
     define( 'PARALLAX_SLIDER_BLOCK_ADMIN_PATH', dirname( __FILE__ ) );
 
